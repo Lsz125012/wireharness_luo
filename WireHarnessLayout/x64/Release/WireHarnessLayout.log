@@ -1,0 +1,15 @@
+﻿  test004.cpp
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\test\test004.cpp(458,28): warning C4305: “参数”: 从“double”到“float”截断
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\test\test004.cpp(461,40): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\test\test004.cpp(462,48): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\test\test004.cpp(472,40): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\test\test004.cpp(488,40): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\LayoutManagement.cpp(1475): warning C4715: “CLayoutManagement::FindDepthestSegmentThisBranch”: 不是所有的控件路径都返回值
+D:\Liushizhao\WireHarnessSegmentLayout\WireHarnessLayout\MoveWireHarnessSegment.cpp(72): warning C4715: “MoveWireHarnessSegement::new_MoveWireHarnessSegementEndPoint”: 不是所有的控件路径都返回值
+  All 2105 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  WireHarnessLayout.vcxproj -> D:\Liushizhao\WireHarnessSegmentLayout\x64\Release\WireHarnessLayout.exe
+  'pwsh.exe' 不是内部或外部命令，也不是可运行的程序
+  或批处理文件。

@@ -1,0 +1,4 @@
+layout start time:Mon Mar  9 14:36:17 2026
+
+ÏßÊøÊıÁ¿:80
+m_fMaxStepSize=2,m_fMinStepSize=1.8,m_nMaxIterationSGD=100
